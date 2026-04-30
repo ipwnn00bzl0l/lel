@@ -10,7 +10,7 @@ I love making new friends, despite the fact I can be a bit awkward ^_^;
 
 c+h ALWAYS!! 
 
-I don't have discord ,, so if u wanna talk w/ me we totally can, we just gotta find a way how, LEL XD
+discord is ipwnn00bzl0l LEL XD
 
 dni is basic dni + i block freely
 
